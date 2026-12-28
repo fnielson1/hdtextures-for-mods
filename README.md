@@ -1,6 +1,6 @@
 # HD textures for mods
 
-Texture packs for Splinter Cell Chaos Theory (PC), for the first six missions, to load with the
+Texture packs for Splinter Cell Chaos Theory (PC), for the eleven single-player maps, to load with the
 [HDTextures mod](https://github.com/fnielson1/splinter-cell-mods).
 
 **Use these files only with a legally owned copy of Splinter Cell Chaos Theory.** They are unofficial, and not
@@ -19,6 +19,11 @@ each mission. Take only the ones you want.
 | `mission4-Penthouse.zip` | 4, Penthouse | Gigachad HD Textures |
 | `mission5-Displace.zip` | 5, Displace | the game's own textures, upscaled |
 | `mission6-Hokkaido.zip` | 6, Hokkaido | the game's own textures, upscaled |
+| `mission7-Battery.zip` | 7, Battery | the game's own textures, upscaled |
+| `mission8-Seoul-One.zip` | 8, Seoul (first part) | the game's own textures, upscaled |
+| `mission9-Seoul-Two.zip` | 9, Seoul (second part) | the game's own textures, upscaled |
+| `mission10-Bathhouse.zip` | 10, Bathhouse | the game's own textures, upscaled |
+| `mission11-Kokubo-Sosho.zip` | 11, Kokubo Sosho | the game's own textures, upscaled |
 
 ## Install
 
@@ -37,7 +42,7 @@ collaborators: <https://www.moddb.com/mods/splinter-cell-chaos-theory-texture-up
 textures is theirs. They are repackaged here for HDTextures, with some textures left out (for example skies,
 which broke in testing, and photographs of people); the game shows its own textures in their place.
 
-**Missions 5 and 6** were upscaled from the game's textures with
+**Missions 5 to 11** were upscaled from the game's textures with
 [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (BSD-3-Clause).
 
 ## Removal
