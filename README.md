@@ -1,6 +1,6 @@
 # HD textures for mods
 
-Texture packs for Splinter Cell Chaos Theory (PC), for the first five missions, to load with the
+Texture packs for Splinter Cell Chaos Theory (PC), for the first six missions, to load with the
 [HDTextures mod](https://github.com/fnielson1/splinter-cell-mods).
 
 **Use these files only with a legally owned copy of Splinter Cell Chaos Theory.** They are unofficial, and not
@@ -18,6 +18,7 @@ each mission. Take only the ones you want.
 | `mission3-Bank.zip` | 3, Bank | Gigachad HD Textures |
 | `mission4-Penthouse.zip` | 4, Penthouse | Gigachad HD Textures |
 | `mission5-Displace.zip` | 5, Displace | the game's own textures, upscaled |
+| `mission6-Hokkaido.zip` | 6, Hokkaido | the game's own textures, upscaled |
 
 ## Install
 
@@ -36,8 +37,9 @@ collaborators: <https://www.moddb.com/mods/splinter-cell-chaos-theory-texture-up
 textures is theirs. They are repackaged here for HDTextures, with some textures left out (for example skies,
 which broke in testing, and photographs of people); the game shows its own textures in their place.
 
-**Mission 5** was upscaled from the game's textures with
-[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (BSD-3-Clause).
+**Missions 5 and 6** were upscaled from the game's textures with
+[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (BSD-3-Clause). [hokkaido-skip.txt](hokkaido-skip.txt) lists IDs of textures left as the game has them in
+mission 6, on top of those in the mod's `displace-skip.txt`.
 
 ## Removal
 
