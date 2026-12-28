@@ -38,8 +38,7 @@ textures is theirs. They are repackaged here for HDTextures, with some textures 
 which broke in testing, and photographs of people); the game shows its own textures in their place.
 
 **Missions 5 and 6** were upscaled from the game's textures with
-[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (BSD-3-Clause). [hokkaido-skip.txt](hokkaido-skip.txt) lists IDs of textures left as the game has them in
-mission 6, on top of those in the mod's `displace-skip.txt`.
+[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (BSD-3-Clause).
 
 ## Removal
 
