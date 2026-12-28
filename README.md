@@ -1,6 +1,6 @@
 # HD textures for mods
 
-Texture packs for Splinter Cell Chaos Theory (PC), for the eleven single-player maps, to load with the
+Texture packs for Splinter Cell Chaos Theory (PC), for the eleven single-player maps and seven co-op maps, to load with the
 [HDTextures mod](https://github.com/fnielson1/splinter-cell-mods).
 
 **Use these files only with a legally owned copy of Splinter Cell Chaos Theory.** They are unofficial, and not
@@ -9,7 +9,7 @@ made or endorsed by Ubisoft. Splinter Cell and its artwork belong to Ubisoft.
 ## Downloads
 
 Get them from the [releases page](https://github.com/fnielson1/hdtextures-for-mods/releases/latest), one zip for
-each mission. Take only the ones you want.
+each map. Take only the ones you want.
 
 | File | Mission | Textures from |
 |---|---|---|
@@ -24,6 +24,13 @@ each mission. Take only the ones you want.
 | `mission9-Seoul-Two.zip` | 9, Seoul (second part) | the game's own textures, upscaled |
 | `mission10-Bathhouse.zip` | 10, Bathhouse | the game's own textures, upscaled |
 | `mission11-Kokubo-Sosho.zip` | 11, Kokubo Sosho | the game's own textures, upscaled |
+| `coop-Training.zip` | Co-op, Training | the game's own textures, upscaled |
+| `coop-Panama.zip` | Co-op, Panama | the game's own textures, upscaled |
+| `coop-Seoul-Three.zip` | Co-op, Seoul | the game's own textures, upscaled |
+| `coop-Chem-Bunker.zip` | Co-op, Chemical Bunker | the game's own textures, upscaled |
+| `coop-GCS.zip` | Co-op, GCS | the game's own textures, upscaled |
+| `coop-Nuclear-Plant.zip` | Co-op, Nuclear Plant | the game's own textures, upscaled |
+| `coop-UN-HQ.zip` | Co-op, UN Headquarters | the game's own textures, upscaled |
 
 ## Install
 
@@ -42,7 +49,7 @@ collaborators: <https://www.moddb.com/mods/splinter-cell-chaos-theory-texture-up
 textures is theirs. They are repackaged here for HDTextures, with some textures left out (for example skies,
 which broke in testing, and photographs of people); the game shows its own textures in their place.
 
-**Missions 5 to 11** were upscaled from the game's textures with
+**Missions 5 to 11 and the co-op maps** were upscaled from the game's textures with
 [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (BSD-3-Clause).
 
 ## Removal
